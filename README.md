@@ -7,11 +7,14 @@ This repository contains the Power BI dashboard, task-by-task documentation, and
 ```
 .
 ├── dashboard/
-│   └── Tata_Project.pbix                             # Interactive Power BI report
+│   ├── Tata_Project.pbix                             # Interactive Power BI report
+│   └──  Tata_Project.pdf                             # Interactive Power BI pdf
 ├── reports/
 │   ├── TCS_Forage_Project_Task_Breakdown.pdf         # 4-page summary (1 task per page)
 │   └── Tata_Data_Visualisation_PowerBI_Report.pdf    # Exported Power BI report PDF
 ├── docs/
+│   ├──CEO_Meeting_Questions.pdf
+│   └──CMO_Meeting_Questions.pdf 
 │   └── Tata_Forage_Certificate.pdf                   # Forage completion certificate
 └── README.md
 ```
