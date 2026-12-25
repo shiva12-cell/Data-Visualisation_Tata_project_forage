@@ -1,6 +1,7 @@
 # Tata - Data Visualisation: Empowering Business with Effective Insights
 
 This repository contains the Power BI dashboard, task-by-task documentation, and completion certificate for the **Tata Insights and Quants** virtual job simulation on Forage (Certificate issued December 20, 2026).
+https://www.theforage.com/simulations/tata/data-visualisation-p5xo
 
 ## Project Structure
 
