@@ -1,40 +1,52 @@
-# Tata - Data Visualisation: Empowering Business with Effective Insights
+# Tata – Data Visualisation: Empowering Business with Effective Insights
 
-This repository contains the Power BI dashboard, task-by-task documentation, and completion certificate for the **Tata Insights and Quants** virtual job simulation on Forage (Certificate issued December 20, 2026).
-https://www.theforage.com/simulations/tata/data-visualisation-p5xo
+This repository contains the interactive Power BI dashboard, executive Q&A summaries, task documentation, and completion certificate for the **Tata Insights and Quants** virtual job simulation on Forage (Certificate issued December 20, 2026).
+
+Forage Simulation: https://www.theforage.com/simulations/tata/data-visualisation-p5xo
 
 ## Project Structure
 
-```
+```text
 .
 ├── dashboard/
-│   ├── Tata_Project_dashbaord.pbix                             # Interactive Power BI report
-│   └──  Tata_Project_dashboard.pdf                             # Interactive Power BI PDF
+│   ├── Tata_project_dashboard.pbix    # Interactive 2-page Power BI report
+│   └── Tata_project_dashboard.pdf     # Exported Power BI report PDF
 ├── docs/
-│   └── Tata_Forage_Certificate.pdf                   # Forage completion certificate
+│   └── Tata_Forage_Certificate.pdf    # Forage completion certificate
 ├── reports/
-│   ├── CEO_QA.pdf 
-│   ├──CMO_QA.pdf
-│   ├── TCS_Forage_Project_Task_Breakdown.pdf         # 4-page summary (1 task per page)
+│   ├── CEO_QA.pdf                     # CEO meeting Q&A summary
+│   ├── CMO_QA.pdf                     # CMO meeting Q&A summary
+│   └── TCS_Forage_Project_Task.pdf    # Simulation task breakdown
 └── README.md
 ```
 
-## Simulation Tasks
+## Dashboard Overview (`Tata_project_dashboard.pbix`)
 
-1. **Framing the Business Scenario** — Defined CEO and CMO questions around overall revenue, geographic performance, top customers, product contribution, repeat purchasing, and monthly retention.
-2. **Choosing the Right Visuals** — Matched each question to clear visual types (KPI cards, clustered column/bar charts, bubble map, 100% stacked bar chart, donut chart, area chart, summary table, and tooltip page).
-3. **Creating Effective Visuals** — Built the interactive **Online Retail Store** Power BI report with dynamic Country, Year, and Month slicers, custom measures (`Repeated customers`, `One time customers`, `Customer retention rate`), and a hover Tooltip page.
-4. **Communicating Insights and Analysis** — Translated dashboard findings into clear recommendations using an Insight -> Evidence -> Action structure.
+### Page 1: Executive Revenue Overview
+- **Slicers:** Year, Month
+- **KPI Cards (4):** Total Revenue (`8.91M`), Avg Order Value (`480.87`), Total Orders (`18.5K`), Total Customers (`4.3K`)
+- **Visuals:**
+  - Monthly Revenue trend (line chart)
+  - Top 5 Country by Revenue (clustered column chart — led by UK at `7.3M`)
+  - Bottom 5 Country by Revenue (clustered column chart)
+  - Top 10 Customer by Revenue (clustered column chart — led by Customer `14646` at `280.21K`)
 
-## Dashboard Overview (`Tata_Project.pbix`)
+### Page 2: Marketing Insights
+- **Slicers:** Reorder Bucket, Year, Month
+- **KPI Cards (4):** Repeat Revenue % (`93.08%`), Repeat Customer % (`65.58%`), Repeat Customer Revenue (`8.30M`), Avg Days to Reorder (`40.23`)
+- **Visuals:**
+  - Repeat vs. One-Time Customers (donut chart — `65.58%` repeat vs. `34.42%` one-time)
+  - Order Repeat in Time Period (column chart — `0–30`, `31–60`, `61–90`, `90+` days)
+  - Top 5 Stock Code by Revenue (column chart — led by `23843` at `168.47K`)
+  - Most Frequent vs. Highest Value Customers (scatter chart)
+  - Top 10 Most Frequent Repeat Customers (table)
 
-- **Report Page (Online Retail Store):**
-  - **Slicers (3):** Country, Year, Month
-  - **KPI Cards (6):** Total Revenue, Quantity, CustomerID count, Country, StockCode, InvoiceNo
-  - **Visuals:** Countries by Revenue Generation (column charts), Revenue and Quantity by Country (bubble map), Top 10 Customers by Revenue (bar chart), Top 5 High Revenue Products with Quantity (100% stacked bar chart), Year/Month Revenue table, Customer Repetition (doughnut chart), and Monthly Customer Retention Rate (area chart)
-- **Tooltip Page:** Displays product `Description`, `StockCode`, `Sum(Revenue)`, and `Sum(Quantity)` on hover
+## How to View
 
+1. Open `dashboard/Tata_project_dashboard.pbix` in Microsoft Power BI Desktop (or view `dashboard/Tata_project_dashboard.pdf` directly on GitHub).
+2. Use the slicers on each page to cross-filter by Year, Month, and Reorder Bucket.
+3. Review `reports/CEO_QA.pdf` and `reports/CMO_QA.pdf` for stakeholder-ready Q&A summaries.
 
-## Tools & Methodologies
+## Tools Used
 
-Microsoft Power BI Desktop, Power Query, DAX measures, interactive slicers, report page tooltips, KPI analysis, customer repetition & retention analysis.
+Microsoft Power BI Desktop, Power Query, DAX Measures, Interactive Slicers, KPI Analysis, Customer Repeat & Retention Analysis.
